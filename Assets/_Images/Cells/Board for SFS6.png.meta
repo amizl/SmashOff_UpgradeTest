@@ -1,0 +1,1163 @@
+fileFormatVersion: 2
+guid: c631a99f412f3b047b19c01b35467f3c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6937076131147183803
+    second: Board for SFS6_0
+  - first:
+      213: -3850329780021956072
+    second: Board for SFS6_1
+  - first:
+      213: -1030197425912041047
+    second: Board for SFS6_2
+  - first:
+      213: -5185531909202894269
+    second: Board for SFS6_3
+  - first:
+      213: -7092982967560405713
+    second: Board for SFS6_4
+  - first:
+      213: -421407743264658441
+    second: Board for SFS6_5
+  - first:
+      213: 3248556752730295197
+    second: Board for SFS6_6
+  - first:
+      213: 9047730905664146192
+    second: Board for SFS6_7
+  - first:
+      213: 8796999489379572560
+    second: Board for SFS6_8
+  - first:
+      213: 4538430308208987867
+    second: Board for SFS6_9
+  - first:
+      213: 4521519942844483138
+    second: Board for SFS6_10
+  - first:
+      213: 2476095153446364730
+    second: Board for SFS6_11
+  - first:
+      213: 8757998615819969042
+    second: Board for SFS6_12
+  - first:
+      213: -68084657522958032
+    second: Board for SFS6_13
+  - first:
+      213: -1198708867291699644
+    second: Board for SFS6_14
+  - first:
+      213: 3184200101417822814
+    second: Board for SFS6_15
+  - first:
+      213: -4247261363645190070
+    second: Board for SFS6_16
+  - first:
+      213: 5577518520153207338
+    second: Board for SFS6_17
+  - first:
+      213: 1196416948899647541
+    second: Board for SFS6_18
+  - first:
+      213: 4452832868721899240
+    second: Board for SFS6_19
+  - first:
+      213: 1299061018134874504
+    second: Board for SFS6_20
+  - first:
+      213: -7866072578112746600
+    second: Board for SFS6_21
+  - first:
+      213: 4262642608632812367
+    second: Board for SFS6_22
+  - first:
+      213: 8255634746700569432
+    second: Board for SFS6_23
+  - first:
+      213: 6991318322270625977
+    second: Board for SFS6_24
+  - first:
+      213: 5659247151124206865
+    second: Board for SFS6_25
+  - first:
+      213: -6434076211962867007
+    second: Board for SFS6_26
+  - first:
+      213: 2463738239933209438
+    second: Board for SFS6_27
+  - first:
+      213: 7306735602009931665
+    second: Board for SFS6_28
+  - first:
+      213: -6250299491096409617
+    second: Board for SFS6_29
+  - first:
+      213: -4696192235987005722
+    second: Board for SFS6_30
+  - first:
+      213: 6732757853327894098
+    second: Board for SFS6_31
+  - first:
+      213: 3003141699920609830
+    second: Board for SFS6_32
+  - first:
+      213: -6997231500983960285
+    second: Board for SFS6_33
+  - first:
+      213: -8251011881452963963
+    second: Board for SFS6_34
+  - first:
+      213: -8676075495319765467
+    second: Board for SFS6_35
+  - first:
+      213: 3940527644731965025
+    second: Board for SFS6_36
+  - first:
+      213: 3696223998086909137
+    second: Board for SFS6_37
+  - first:
+      213: -5005471227284432591
+    second: Board for SFS6_38
+  - first:
+      213: -7679636068860937514
+    second: Board for SFS6_39
+  - first:
+      213: -5186497564248055052
+    second: Board for SFS6_40
+  - first:
+      213: -3094840839337400558
+    second: Board for SFS6_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 117
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Board for SFS6_2
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 136
+        width: 129
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1bdfb36e004b1f0800000000000000
+      internalID: -1030197425912041047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_3
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 270
+        width: 129
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3422284e33a4908b0800000000000000
+      internalID: -5185531909202894269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_4
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 402
+        width: 129
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d7aac3299a09d90800000000000000
+      internalID: -7092982967560405713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_5
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 533
+        width: 128
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb6c15e3ebd62af0800000000000000
+      internalID: -421407743264658441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_6
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 664
+        width: 128
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b8f2fa721351d20800000000000000
+      internalID: 3248556752730295197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_7
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 136
+        width: 128
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b4f6f525fff8d70800000000000000
+      internalID: 9047730905664146192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_8
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 270
+        width: 127
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b13c55d68351a70800000000000000
+      internalID: 8796999489379572560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_9
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 403
+        width: 127
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdec9a6d15ebbfe30800000000000000
+      internalID: 4538430308208987867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_10
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 665
+        width: 127
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24607169e6aafbe30800000000000000
+      internalID: 4521519942844483138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_11
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 534
+        width: 126
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36ac335c6bdc5220800000000000000
+      internalID: 2476095153446364730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_12
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 137
+        width: 128
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212ef47d659aa8970800000000000000
+      internalID: 8757998615819969042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_13
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 271
+        width: 127
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031a0bd5d5d1e0ff0800000000000000
+      internalID: -68084657522958032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_14
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 665
+        width: 126
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446a7ffd2a45d5fe0800000000000000
+      internalID: -1198708867291699644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_15
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 535
+        width: 126
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5aa5c22f1d803c20800000000000000
+      internalID: 3184200101417822814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_16
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 403
+        width: 126
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40ffafea42be05c0800000000000000
+      internalID: -4247261363645190070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_17
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 666
+        width: 126
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22f4e90b83576d40800000000000000
+      internalID: 5577518520153207338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_18
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 535
+        width: 126
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5309b6a40e68a9010800000000000000
+      internalID: 1196416948899647541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_19
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 403
+        width: 127
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e63a58e6e3abcd30800000000000000
+      internalID: 4452832868721899240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_20
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 271
+        width: 127
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8898c7ffc11370210800000000000000
+      internalID: 1299061018134874504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_21
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 137
+        width: 127
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b062c9aa816d290800000000000000
+      internalID: -7866072578112746600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_22
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 666
+        width: 127
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43d00c3ed2f72b30800000000000000
+      internalID: 4262642608632812367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_23
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 535
+        width: 128
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b9578df08e19270800000000000000
+      internalID: 8255634746700569432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_24
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 404
+        width: 127
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0ee96f8f6260160800000000000000
+      internalID: 6991318322270625977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_25
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 272
+        width: 128
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11556eacc4fa98e40800000000000000
+      internalID: 5659247151124206865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_26
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 138
+        width: 129
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2992046c195b6a0800000000000000
+      internalID: -6434076211962867007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_27
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 666
+        width: 128
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bd3c230e4f03220800000000000000
+      internalID: 2463738239933209438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_28
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 536
+        width: 128
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f7089315db66560800000000000000
+      internalID: 7306735602009931665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_29
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 404
+        width: 129
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9c4657ab97249a0800000000000000
+      internalID: -6250299491096409617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_30
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 272
+        width: 129
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee0c09fa06c3deb0800000000000000
+      internalID: -4696192235987005722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_31
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 138
+        width: 130
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256a45e889f8f6d50800000000000000
+      internalID: 6732757853327894098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_32
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 667
+        width: 130
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6224ee9f67d4da920800000000000000
+      internalID: 3003141699920609830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_33
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 536
+        width: 130
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d7da4d507d4ee90800000000000000
+      internalID: -6997231500983960285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_34
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 404
+        width: 131
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587f778d8648e7d80800000000000000
+      internalID: -8251011881452963963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_35
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 272
+        width: 131
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e7ef80e43689780800000000000000
+      internalID: -8676075495319765467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_36
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 137
+        width: 132
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16efadbd3019fa630800000000000000
+      internalID: 3940527644731965025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_37
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 667
+        width: 131
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc8e309420ab4330800000000000000
+      internalID: 3696223998086909137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_38
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 536
+        width: 132
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139d54c507ef88ab0800000000000000
+      internalID: -5005471227284432591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_39
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 404
+        width: 131
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da344f0fa37c6590800000000000000
+      internalID: -7679636068860937514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_40
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 272
+        width: 132
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2e09ec1fbd508b0800000000000000
+      internalID: -5186497564248055052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Board for SFS6_41
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 138
+        width: 133
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2172cee57aaec05d0800000000000000
+      internalID: -3094840839337400558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a87f191e92d5bdf4bac734eb02bc8103
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Board for SFS6_10: 4521519942844483138
+      Board for SFS6_11: 2476095153446364730
+      Board for SFS6_12: 8757998615819969042
+      Board for SFS6_13: -68084657522958032
+      Board for SFS6_14: -1198708867291699644
+      Board for SFS6_15: 3184200101417822814
+      Board for SFS6_16: -4247261363645190070
+      Board for SFS6_17: 5577518520153207338
+      Board for SFS6_18: 1196416948899647541
+      Board for SFS6_19: 4452832868721899240
+      Board for SFS6_2: -1030197425912041047
+      Board for SFS6_20: 1299061018134874504
+      Board for SFS6_21: -7866072578112746600
+      Board for SFS6_22: 4262642608632812367
+      Board for SFS6_23: 8255634746700569432
+      Board for SFS6_24: 6991318322270625977
+      Board for SFS6_25: 5659247151124206865
+      Board for SFS6_26: -6434076211962867007
+      Board for SFS6_27: 2463738239933209438
+      Board for SFS6_28: 7306735602009931665
+      Board for SFS6_29: -6250299491096409617
+      Board for SFS6_3: -5185531909202894269
+      Board for SFS6_30: -4696192235987005722
+      Board for SFS6_31: 6732757853327894098
+      Board for SFS6_32: 3003141699920609830
+      Board for SFS6_33: -6997231500983960285
+      Board for SFS6_34: -8251011881452963963
+      Board for SFS6_35: -8676075495319765467
+      Board for SFS6_36: 3940527644731965025
+      Board for SFS6_37: 3696223998086909137
+      Board for SFS6_38: -5005471227284432591
+      Board for SFS6_39: -7679636068860937514
+      Board for SFS6_4: -7092982967560405713
+      Board for SFS6_40: -5186497564248055052
+      Board for SFS6_41: -3094840839337400558
+      Board for SFS6_5: -421407743264658441
+      Board for SFS6_6: 3248556752730295197
+      Board for SFS6_7: 9047730905664146192
+      Board for SFS6_8: 8796999489379572560
+      Board for SFS6_9: 4538430308208987867
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

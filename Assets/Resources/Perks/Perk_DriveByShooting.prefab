@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5683903902959728080
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7169726047251199763}
+  - component: {fileID: 2532132601374007534}
+  - component: {fileID: 7827166897381789746}
+  m_Layer: 0
+  m_Name: Perk_DriveByShooting
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7169726047251199763
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5683903902959728080}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 869.0356, y: 374.9537, z: -3.0717072}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2532132601374007534
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5683903902959728080}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d72d48248695394fb619fc7e400c4d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  leftGunMuzzle: {fileID: 0}
+  rightGunMuzzle: {fileID: 0}
+  muzzleFlashPrefab: {fileID: 0}
+--- !u!114 &7827166897381789746
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5683903902959728080}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a7727052253cdb479a4f926fbc9bc59, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  perkPrefab: {fileID: 5683903902959728080}
+  perkId: driveByShooting
+  displayName: Drive By Shooting
+  icon: {fileID: 7070296107401622185, guid: 246b3c149e195e4429d976a2190c3439, type: 3}
+  applicableUnits:
+  - Jeep
